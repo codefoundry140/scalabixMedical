@@ -1,5 +1,4 @@
 .venv
-.vscode
 .idea/
 __pycache__/
 db.sqlite3
@@ -11,3 +10,7 @@ staticfiles
 tmp/
 .dockerignore
 logs
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
